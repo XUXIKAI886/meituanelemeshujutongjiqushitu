@@ -4171,6 +4171,12 @@
         "cancellations": 3,
         "commissionStores": 462,
         "totalRevenue": 3977.29
+      },
+      {
+        "date": "2026-12-23",
+        "cancellations": 5,
+        "commissionStores": 455,
+        "totalRevenue": 3230.21
       }
     ]
   },
@@ -6899,13 +6905,19 @@
         "date": "2026-12-22",
         "cancellations": 3,
         "commissionStores": 226,
-        "totalRevenue": 1770.8
+        "totalRevenue": 1771.95
       },
       {
         "date": "2026-12-23",
         "cancellations": 6,
         "commissionStores": 228,
-        "totalRevenue": 1293.87
+        "totalRevenue": 1330.91
+      },
+      {
+        "date": "2026-12-24",
+        "cancellations": 1,
+        "commissionStores": 215,
+        "totalRevenue": 1323.04
       }
     ]
   }
